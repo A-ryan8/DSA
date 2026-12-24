@@ -219,4 +219,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2089-find-target-indices-after-sorting-array](https://github.com/A-ryan8/DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0176-second-highest-salary](https://github.com/A-ryan8/DSA/tree/main/0176-second-highest-salary/) | Medium |
 <!---LeetCode Topics End-->
