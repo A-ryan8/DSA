@@ -225,4 +225,5 @@
 | [0176-second-highest-salary](https://github.com/A-ryan8/DSA/tree/main/0176-second-highest-salary/) | Medium |
 | [0182-duplicate-emails](https://github.com/A-ryan8/DSA/tree/main/0182-duplicate-emails/) | Easy |
 | [0183-customers-who-never-order](https://github.com/A-ryan8/DSA/tree/main/0183-customers-who-never-order/) | Easy |
+| [1068-product-sales-analysis-i](https://github.com/A-ryan8/DSA/tree/main/1068-product-sales-analysis-i/) | Easy |
 <!---LeetCode Topics End-->
