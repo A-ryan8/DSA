@@ -228,6 +228,7 @@
 | [0183-customers-who-never-order](https://github.com/A-ryan8/DSA/tree/main/0183-customers-who-never-order/) | Easy |
 | [0197-rising-temperature](https://github.com/A-ryan8/DSA/tree/main/0197-rising-temperature/) | Easy |
 | [0511-game-play-analysis-i](https://github.com/A-ryan8/DSA/tree/main/0511-game-play-analysis-i/) | Easy |
+| [0577-employee-bonus](https://github.com/A-ryan8/DSA/tree/main/0577-employee-bonus/) | Easy |
 | [0607-sales-person](https://github.com/A-ryan8/DSA/tree/main/0607-sales-person/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/A-ryan8/DSA/tree/main/1068-product-sales-analysis-i/) | Easy |
 <!---LeetCode Topics End-->
