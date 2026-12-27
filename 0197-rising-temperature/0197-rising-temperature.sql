@@ -1,10 +1,7 @@
 # Write your MySQL query statement below
-SELECT id
-FROM (
-    SELECT id, recordDate, temperature,
-           LAG(temperature) OVER(ORDER BY recordDate) AS prev_temp,
-           LAG(recordDate) OVER(ORDER BY recordDate) AS prev_date
-    FROM Weather
-) t
-WHERE temperature > prev_temp
-AND DATEDIFF(recordDate, prev_date) = 1;
+select id 
+from(
+select id,temperature,recordDate,
+lag(temperature) over(order by recordDate) as c,
+lag(recordDate) over()as prevr
+from Weather)t where temperature>c and datediff(recordDate,prevr)=1
