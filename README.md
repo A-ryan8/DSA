@@ -231,5 +231,6 @@
 | [0577-employee-bonus](https://github.com/A-ryan8/DSA/tree/main/0577-employee-bonus/) | Easy |
 | [0607-sales-person](https://github.com/A-ryan8/DSA/tree/main/0607-sales-person/) | Easy |
 | [0610-triangle-judgement](https://github.com/A-ryan8/DSA/tree/main/0610-triangle-judgement/) | Easy |
+| [0619-biggest-single-number](https://github.com/A-ryan8/DSA/tree/main/0619-biggest-single-number/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/A-ryan8/DSA/tree/main/1068-product-sales-analysis-i/) | Easy |
 <!---LeetCode Topics End-->
