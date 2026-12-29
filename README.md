@@ -238,6 +238,7 @@
 | [1068-product-sales-analysis-i](https://github.com/A-ryan8/DSA/tree/main/1068-product-sales-analysis-i/) | Easy |
 | [1084-sales-analysis-iii](https://github.com/A-ryan8/DSA/tree/main/1084-sales-analysis-iii/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/A-ryan8/DSA/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
+| [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/A-ryan8/DSA/tree/main/1581-customer-who-visited-but-did-not-make-any-transactions/) | Easy |
 | [1683-invalid-tweets](https://github.com/A-ryan8/DSA/tree/main/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/A-ryan8/DSA/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 <!---LeetCode Topics End-->
