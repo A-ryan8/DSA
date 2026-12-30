@@ -229,6 +229,7 @@
 | [0197-rising-temperature](https://github.com/A-ryan8/DSA/tree/main/0197-rising-temperature/) | Easy |
 | [0511-game-play-analysis-i](https://github.com/A-ryan8/DSA/tree/main/0511-game-play-analysis-i/) | Easy |
 | [0550-game-play-analysis-iv](https://github.com/A-ryan8/DSA/tree/main/0550-game-play-analysis-iv/) | Medium |
+| [0570-managers-with-at-least-5-direct-reports](https://github.com/A-ryan8/DSA/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [0577-employee-bonus](https://github.com/A-ryan8/DSA/tree/main/0577-employee-bonus/) | Easy |
 | [0584-find-customer-referee](https://github.com/A-ryan8/DSA/tree/main/0584-find-customer-referee/) | Easy |
 | [0607-sales-person](https://github.com/A-ryan8/DSA/tree/main/0607-sales-person/) | Easy |
