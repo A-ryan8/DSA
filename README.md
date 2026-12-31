@@ -32,6 +32,7 @@
 | [0012-integer-to-roman](https://github.com/A-ryan8/DSA/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/A-ryan8/DSA/tree/main/0013-roman-to-integer/) | Easy |
 | [0049-group-anagrams](https://github.com/A-ryan8/DSA/tree/main/0049-group-anagrams/) | Medium |
+| [0242-valid-anagram](https://github.com/A-ryan8/DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0525-contiguous-array](https://github.com/A-ryan8/DSA/tree/main/0525-contiguous-array/) | Medium |
 | [0817-linked-list-components](https://github.com/A-ryan8/DSA/tree/main/0817-linked-list-components/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/A-ryan8/DSA/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -82,6 +83,7 @@
 | [0022-generate-parentheses](https://github.com/A-ryan8/DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0049-group-anagrams](https://github.com/A-ryan8/DSA/tree/main/0049-group-anagrams/) | Medium |
 | [0079-word-search](https://github.com/A-ryan8/DSA/tree/main/0079-word-search/) | Medium |
+| [0242-valid-anagram](https://github.com/A-ryan8/DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/A-ryan8/DSA/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0856-score-of-parentheses](https://github.com/A-ryan8/DSA/tree/main/0856-score-of-parentheses/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/A-ryan8/DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
@@ -191,6 +193,7 @@
 | [0018-4sum](https://github.com/A-ryan8/DSA/tree/main/0018-4sum/) | Medium |
 | [0047-permutations-ii](https://github.com/A-ryan8/DSA/tree/main/0047-permutations-ii/) | Medium |
 | [0049-group-anagrams](https://github.com/A-ryan8/DSA/tree/main/0049-group-anagrams/) | Medium |
+| [0242-valid-anagram](https://github.com/A-ryan8/DSA/tree/main/0242-valid-anagram/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/A-ryan8/DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
