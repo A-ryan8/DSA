@@ -256,6 +256,7 @@
 | [1633-percentage-of-users-attended-a-contest](https://github.com/A-ryan8/DSA/tree/main/1633-percentage-of-users-attended-a-contest/) | Easy |
 | [1661-average-time-of-process-per-machine](https://github.com/A-ryan8/DSA/tree/main/1661-average-time-of-process-per-machine/) | Easy |
 | [1683-invalid-tweets](https://github.com/A-ryan8/DSA/tree/main/1683-invalid-tweets/) | Easy |
+| [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/A-ryan8/DSA/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/A-ryan8/DSA/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
