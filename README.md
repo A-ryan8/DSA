@@ -142,15 +142,18 @@
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0662-maximum-width-of-binary-tree](https://github.com/A-ryan8/DSA/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/A-ryan8/DSA/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/A-ryan8/DSA/tree/main/0079-word-search/) | Medium |
+| [0662-maximum-width-of-binary-tree](https://github.com/A-ryan8/DSA/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/A-ryan8/DSA/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0662-maximum-width-of-binary-tree](https://github.com/A-ryan8/DSA/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/A-ryan8/DSA/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -253,4 +256,8 @@
 | [1661-average-time-of-process-per-machine](https://github.com/A-ryan8/DSA/tree/main/1661-average-time-of-process-per-machine/) | Easy |
 | [1683-invalid-tweets](https://github.com/A-ryan8/DSA/tree/main/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/A-ryan8/DSA/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0662-maximum-width-of-binary-tree](https://github.com/A-ryan8/DSA/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 <!---LeetCode Topics End-->
